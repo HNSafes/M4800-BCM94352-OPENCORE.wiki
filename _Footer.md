@@ -1,1 +1,1 @@
-# Mọi thắc mắc anh em vui lòng liên hệ mình qua số đt 0916867600.
+# Mọi thắc mắc anh em vui lòng liên hệ mình qua số đt 0916867600 để đc hõ trợ.
